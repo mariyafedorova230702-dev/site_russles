@@ -87,9 +87,9 @@
             <nav class="main-nav">
                 <a href="{{ url_for('home') }}">{{ t('nav.home') }}</a>
                 <a href="{{ url_for('catalog') }}">{{ t('nav.catalog') }}</a>
-                <a href="{{ url_for('home') }}#wood-products">{{ t('nav.wood_products') }}</a>
+                <a href="{{ url_for('category_page', category_slug='izdeliya-iz-dereva') }}">{{ t('nav.wood_products') }}</a>
                 <a href="{{ url_for('information_page', page_slug='about') }}">{{ t('nav.about') }}</a>
-                <a href="#contacts">{{ t('nav.contacts') }}</a>
+                <a href="{{ url_for('home') }}#contacts">{{ t('nav.contacts') }}</a>
             </nav>
 
             <form class="header-search" action="{{ url_for('catalog') }}" method="get">
@@ -192,7 +192,7 @@
 
             <div class="contact-card">
                 <h3>WhatsApp</h3>
-                <p><a href="tel:+77772002742">+7 777 200 27 42</a></p>
+                <p><a href="{{ whatsapp_url }}" target="_blank" rel="noopener">+7 700 466 60 66</a></p>
             </div>
 
             <div class="contact-card">

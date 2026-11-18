@@ -134,7 +134,7 @@
     "display_name": "Беседка 3×3 м",
     "category": "изделия из дерева",
     "description": "Деревянная беседка под заказ. Изготовим по вашим размерам и проекту.",
-    "base_price": 0,
+    "base_price": 150000,
     "unit": "шт",
     "image": "images/беседка17.webp",
     "variants": [],
@@ -148,7 +148,7 @@
     "display_name": "Беседка 4×4 м",
     "category": "изделия из дерева",
     "description": "Деревянная беседка под заказ. Изготовим по вашим размерам и проекту.",
-    "base_price": 0,
+    "base_price": 150000,
     "unit": "шт",
     "image": "images/беседка.webp",
     "variants": [],
@@ -162,7 +162,7 @@
     "display_name": "Беседка 5×5 м",
     "category": "изделия из дерева",
     "description": "Просторная деревянная беседка под заказ. Изготовим по вашим размерам и проекту.",
-    "base_price": 0,
+    "base_price": 150000,
     "unit": "шт",
     "image": "images/беседка1.webp",
     "variants": [],
@@ -176,7 +176,7 @@
     "display_name": "Беседка по индивидуальному проекту",
     "category": "изделия из дерева",
     "description": "Беседки любой формы и размера по вашему проекту. Расчёт стоимости бесплатно.",
-    "base_price": 0,
+    "base_price": 150000,
     "unit": "шт",
     "image": "images/беседка17.webp",
     "variants": [],
@@ -5375,7 +5375,7 @@
   },
   {
     "id": 476,
-    "name": "Термо-доска сосна АВ",
+    "name": "Термо-доска сосна С",
     "category": "доска",
     "wood_type": "сосна",
     "thickness": "42 мм",
@@ -5917,42 +5917,6 @@
       "Сорт": "АВ",
       "Единица": "п/м"
     }
-  },
-  {
-    "source_row": 192,
-    "name": "Брусок термо",
-    "catalog_name": "Брусок термо",
-    "dimension_label": "40 мм × 60 мм × 3 м",
-    "display_name": "Брусок термо — 40 мм × 60 мм × 3 м",
-    "category": "брусок",
-    "wood_type": "сосна",
-    "grade": "",
-    "thickness": "40 мм",
-    "width": "60 мм",
-    "length": "3 м",
-    "purpose": [
-      "для каркаса",
-      "для обрешётки"
-    ],
-    "availability": "уточнить",
-    "description": "Строганый брусок из сосны 40 мм × 60 мм × 2 м - 3 м. Для обрешётки, каркасов и столярных работ в Алматы.",
-    "image": "images/Brusok-sosna.webp",
-    "base_price": 500,
-    "unit": "п/м",
-    "note": "",
-    "variant_label": "40 мм × 60 мм × 2-3 м",
-    "variants": [],
-    "characteristics": {
-      "Единица": "п/м",
-      "Порода": "сосна",
-      "Толщина": "40 мм",
-      "Ширина": "60 мм",
-      "Длина": "3 м"
-    },
-    "id": 172,
-    "slug": "brusok-termo-40-mm-60-mm-3-m-1",
-    "popular": false,
-    "seo_name": "Брусок термо — 40 мм × 60 мм × 2-3 м"
   },
   {
     "id": 484,
@@ -6837,7 +6801,7 @@
     "catalog_name": "Брус лиственница",
     "dimension_label": "45 мм × 105 мм × 4 м",
     "display_name": "Брус лиственница — 45 мм × 105 мм × 4 м",
-    "category": "брусок",
+    "category": "брус",
     "wood_type": "лиственница",
     "grade": "",
     "thickness": "45 мм",
@@ -6863,37 +6827,9 @@
       "Длина": "4 м"
     },
     "id": 201,
-    "slug": "brus-listvennica-45-mm-105-mm-4-m",
+    "slug": "brus-brus-listvennica-45-105-4",
     "popular": false,
     "seo_name": "Брус лиственница — 45 мм × 105 мм × 4 м"
-  },
-  {
-    "id": 509,
-    "name": "Наличник липа Э",
-    "category": "погонаж",
-    "wood_type": "липа",
-    "thickness": "15 мм",
-    "width": "70 мм",
-    "length": "2.7 м",
-    "unit": "п/м",
-    "base_price": 1900,
-    "grade": "Э",
-    "availability": "уточнить",
-    "image": "images/ugolok.webp",
-    "description": "Наличник липа Э 15 мм × 70 мм × 2.7 м. Сорт Э. В Алматы.",
-    "purpose": [],
-    "slug": "nalichnik-lipa-e-15-70-2-7-e",
-    "note": "",
-    "popular": false,
-    "variants": [],
-    "characteristics": {
-      "Порода": "липа",
-      "Толщина": "15 мм",
-      "Ширина": "70 мм",
-      "Длина": "2.7 м",
-      "Сорт": "Э",
-      "Единица": "п/м"
-    }
   },
   {
     "id": 510,
@@ -6959,7 +6895,7 @@
   },
   {
     "id": 511,
-    "name": "Шпатик",
+    "name": "Штапик",
     "category": "погонаж",
     "wood_type": "сосна",
     "thickness": "10 мм",
@@ -6970,7 +6906,7 @@
     "grade": "",
     "availability": "уточнить",
     "image": "images/ugolok.webp",
-    "description": "Шпатик 10 мм × 10 мм × 2.5 м. В Алматы.",
+    "description": "Штапик 10 мм × 10 мм × 2.5 м. В Алматы.",
     "purpose": [],
     "slug": "shpatik-10-10-2-5",
     "note": "",
@@ -7018,41 +6954,6 @@
     "slug": "nashchelnik-sosna-gribok-10-mm-30-mm-2-5-m",
     "popular": false,
     "seo_name": "Нащельник сосна грибок — 10 мм × 30 мм × 2.5 м"
-  },
-  {
-    "source_row": 228,
-    "name": "Нащельник сосна",
-    "catalog_name": "Нащельник сосна",
-    "dimension_label": "10 мм × 30 мм × 2.2 м",
-    "display_name": "Нащельник сосна — 10 мм × 30 мм × 2.2 м",
-    "category": "погонаж",
-    "wood_type": "сосна",
-    "grade": "",
-    "thickness": "10 мм",
-    "width": "30 мм",
-    "length": "2.2 м",
-    "purpose": [
-      "для отделки"
-    ],
-    "availability": "уточнить",
-    "description": "Погонажные изделия из сосны. Для отделки стыков, углов, откосов и дверных проёмов.",
-    "image": "images/hero.webp",
-    "base_price": 450,
-    "unit": "п/м",
-    "note": "",
-    "variant_label": "10 мм × 30 мм × 2.2 м",
-    "variants": [],
-    "characteristics": {
-      "Единица": "п/м",
-      "Порода": "сосна",
-      "Толщина": "10 мм",
-      "Ширина": "30 мм",
-      "Длина": "2.2 м"
-    },
-    "id": 205,
-    "slug": "nashchelnik-sosna-10-mm-30-mm-2-2-m-1",
-    "popular": false,
-    "seo_name": "Нащельник сосна — 10 мм × 30 мм × 2.2 м"
   },
   {
     "id": 512,
@@ -7457,41 +7358,6 @@
       "Длина": "1.8 м - 3 м",
       "Единица": "п/м"
     }
-  },
-  {
-    "source_row": 240,
-    "name": "Уголок липа",
-    "catalog_name": "Уголок липа",
-    "dimension_label": "25 мм × 25 мм × 2.5 м",
-    "display_name": "Уголок липа — 25 мм × 25 мм × 2.5 м",
-    "category": "погонаж",
-    "wood_type": "липа",
-    "grade": "",
-    "thickness": "25 мм",
-    "width": "25 мм",
-    "length": "2.5 м",
-    "purpose": [
-      "для отделки"
-    ],
-    "availability": "уточнить",
-    "description": "Погонажные изделия из липы. Для отделки стыков, углов, откосов и дверных проёмов.",
-    "image": "images/ugolok.webp",
-    "base_price": 1500,
-    "unit": "п/м",
-    "note": "",
-    "variant_label": "25 мм × 25 мм × 2.5 м",
-    "variants": [],
-    "characteristics": {
-      "Единица": "п/м",
-      "Порода": "липа",
-      "Толщина": "25 мм",
-      "Ширина": "25 мм",
-      "Длина": "2.5 м"
-    },
-    "id": 217,
-    "slug": "ugolok-lipa-25-mm-25-mm-2-5-m-2-2",
-    "popular": false,
-    "seo_name": "Уголок липа — 25 мм × 25 мм × 2.5 м — арт. 217"
   },
   {
     "id": 514,
